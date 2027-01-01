@@ -1,0 +1,43 @@
+# Local memory and generated project instructions
+/.ai-memory-project
+/AGENTS.md
+/AI-MEMORY.md
+/TASK_STATE.md
+/DATABASE/
+/PROJECTS/
+/GLOBAL/
+/BACKUPS/
+
+# Earlier local memory layout
+/conversations/
+/decisions/
+/lessons/
+/profile/
+/projects/
+/tasks/
+
+# Python and local configuration
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.venv/
+.env
+.env.*
+!.env.example
+/.aws/
+/.codex/
+/.agents/
+
+# SQLite and its sidecar files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Backup files
+*.tar.gz
+
+# OS
+.DS_Store
